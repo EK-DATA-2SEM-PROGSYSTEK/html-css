@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "image-header image-header"
+        "size-options inclusions"
+        ". order-button";
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    grid-gap: 20px;
+}
+
+.image-header {
+    grid-area: image-header;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2E3D34;
+    padding: 20px;
+}
+
+.image-header img {
+    max-width: 150px;
+}
+
+.product-details h1 {
+    font-size: 2em;
+    color: white;
+}
+
+.product-details p {
+    font-size: 1.2em;
+    color: white;
+    margin-top: 10px;
+}
+
+.size-options {
+    grid-area: size-options;
+}
+
+.inclusions {
+    grid-area: inclusions;
+}
+
+.size-options h2, .inclusions h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.sizes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.size {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 80px;
+}
+
+.size.selected {
+    border: 2px solid green;
+    background-color: #f0f8f0;
+}
+
+.option {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.option p {
+    margin-right: 10px;
+    font-size: 1.1em;
+}
+
+.option select {
+    padding: 5px;
+    font-size: 1em;
+    width: 50%;
+}
+
+.order-button {
+    grid-area: order-button;
+    align-self: end;
+    justify-self: end;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.order-button:hover {
+    background-color: #45a049;
+}

@@ -1,0 +1,41 @@
+/* Reset standardmargener og padding på hele dokumentet */
+body, h1, h2, h3, p, table {
+    margin: 0;
+    padding: 0;
+}
+
+/* Anvend en let baggrundsfarve til hele dokumentet */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Centrér tabellen på siden og giv en lille skygge for dybdeeffekt */
+table {
+    margin: 50px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Giv tabellen en pæn kant */
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Giv overskrifterne en mørkere baggrund og hvid tekstfarve */
+th {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Giv hver anden række en lysegrå baggrund for bedre læsbarhed */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Gør hover-effekten mere tydelig ved at ændre baggrundsfarven */
+tr:hover {
+    background-color: #e0e0e0;
+}
